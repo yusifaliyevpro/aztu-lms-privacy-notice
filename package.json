@@ -19,7 +19,7 @@
     "lint:fix": "oxlint --fix"
   },
   "dependencies": {
-    "next": "16.4.6",
+    "next": "16.5.0",
     "react": "19.3.1",
     "react-dom": "19.3.1"
   },
@@ -29,8 +29,8 @@
     "@types/react": "19.3.3",
     "@types/react-dom": "19.3.0",
     "greenly": "1.4.0",
-    "oxfmt": "0.80.0",
-    "oxlint": "1.95.0",
+    "oxfmt": "0.81.0",
+    "oxlint": "1.96.0",
     "oxlint-tsgolint": "7.0.2009",
     "postcss-load-config": "6.0.1",
     "tailwindcss": "4.3.5",
