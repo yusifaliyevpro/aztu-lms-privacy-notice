@@ -34,5 +34,16 @@
     "oxlint-tsgolint": "7.1.2000",
     "tailwindcss": "4.3.5",
     "typescript": "7.1.2"
+  },
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": ">=12.30.1 <13",
+      "onFail": "download"
+    }
+  },
+  "engines": {
+    "node": ">=24.24.0",
+    "pnpm": ">=12.30.1 <13"
   }
 }
